@@ -4,6 +4,9 @@ Options described below can be changed in Administrator Panel → Drop-in UI Pay
 
 |     Braintree Option     |  Spree Braintree Option  |             Description              |
 | ------------------------ |:------------------------:| ------------------------------------ |
+| Production Merchant ID   | Merchant | Merchant identifier is needed for proper gateway functioning. [More information](https://developers.braintreepayments.com/start/go-live/ruby#go-live) |
+| Public Key               | Public key | Public key is needed for proper gateway functioning. [More information](https://developers.braintreepayments.com/start/go-live/ruby#go-live) |
+| Private Key               | Private key | Private key is needed for proper gateway functioning. [More information](https://developers.braintreepayments.com/start/go-live/ruby#go-live) |
 | Container                | DropinUI Container (Advanced settings) | DropinUI Container is an HTML element that contains the Drop-in UI inline form. [More information](https://developers.braintreepayments.com/guides/drop-in/javascript/v2#container) |
 | Form                     | Checkout Form (Advanced settings) | Checkout Form is an HTML form to which braintree.js behaviour is attached. [More information](https://developers.braintreepayments.com/guides/drop-in/javascript/v2#form) |
 |                          | Error Messages Container (Advanced settings) | Error Messages Container is an HTML element that is used to display error messages in form of flash messages. |
