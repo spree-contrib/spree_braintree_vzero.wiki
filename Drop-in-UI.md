@@ -1,0 +1,15 @@
+# Drop-in UI
+
+Options described below can be changed in Administrator Panel → Drop-in UI Payment Method edit. Options marked as "Advanced settings" are inside Advanced settings dropdown.
+
+|     Braintree Option     |  Spree Braintree Option  |             Description              |
+| ------------------------ |:------------------------:| ------------------------------------ |
+| Container                | DropinUI Container (Advanced settings) | DropinUI Container is an HTML element that contains the Drop-in UI inline form. [More information](https://developers.braintreepayments.com/guides/drop-in/javascript/v2#container) |
+| Form                     | Checkout Form (Advanced settings) | Checkout Form is an HTML form to which braintree.js behaviour is attached. [More information](https://developers.braintreepayments.com/guides/drop-in/javascript/v2#form) |
+|                          | Error Messages Container (Advanced settings) | Error Messages Container is an HTML element that is used to display error messages in form of flash messages. |
+| Advanced Fraud Tools     | Advanced Fraud Tools (Advanced settings) | Enabling Advanced Fraud Tools will add fraud protection for Vault payments. [More information](https://developers.braintreepayments.com/guides/advanced-fraud-tools/overview) |
+| 3D Secure                | 3D Secure (Advanced settings) | Enabling 3D Secure will add additional layer of verification for credit card payments. [More information](https://developers.braintreepayments.com/guides/3d-secure/overview) |
+| Descriptor name          | Card or Bank statement name (Advanced settings) | Card or Bank statement name will be displayed on consumer’s bank or card statement. [More information](https://developers.braintreepayments.com/reference/request/transaction/sale/ruby#descriptor.name) |
+| Store in Vault  | Store Payment in Vault (Advanced settings) | Store Payment in Vault describes Vault behaviour. It can be set to always store payment, to store only successful payments, or not to store payment at all. [More information](https://developers.braintreepayments.com/reference/request/transaction/sale/ruby#storing-in-vault) |
+| Store Shipping Address in Vault  | Pass Billing and Shipping Address (Advanced settings) | Pass Billing and Shipping Address determines whether addresses should be always associated with user. Parameter is only used when payment is stored in Vault [More information](https://developers.braintreepayments.com/reference/request/transaction/sale/ruby#options.store_shipping_address_in_vault) |
+| Submit for Settlement  | Auto Capture (Advanced settings) | Auto Capture determines whether an authorized transaction is submitted for settlement [More information](https://developers.braintreepayments.com/reference/request/transaction/sale/ruby#options.submit_for_settlement) |
