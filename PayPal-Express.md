@@ -1,5 +1,3 @@
-# PayPal Express
-
 Options described below can be changed in Administrator Panel → PayPal Express Payment Method edit. Options marked as "Advanced settings" are inside Advanced settings dropdown.
 
 |     Braintree Option     |  Spree Braintree Option  |             Description              | Default value |
