@@ -12,3 +12,4 @@ Options described below can be changed in Administrator Panel → PayPal Express
 | Display Name  | PayPal Display Name (Advanced settings) | PayPal Display Name is the merchant name displayed inside of the PayPal lightbox. [More information](https://developers.braintreepayments.com/guides/paypal/client-side/javascript/v2#options) |
 |               | PayPal Display on Cart (Advanced settings) | PayPal Display on Cart toggles visibility of PayPal Express button. | Enabled |
 | Submit for Settlement  | Auto Capture (Advanced settings) | Auto Capture determines whether an authorized transaction is submitted for settlement [More information](https://developers.braintreepayments.com/reference/request/transaction/sale/ruby#options.submit_for_settlement) | Use App Default (false) |
+|       | Active | Active setting determines whether payment method will be available for customers. If set to "No", this payment method will not be used. | Yes |
