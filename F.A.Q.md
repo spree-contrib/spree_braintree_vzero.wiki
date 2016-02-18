@@ -9,3 +9,7 @@ Currently, PayPal Express does not return the Phone number, which is required in
 ### How can I test the payment gatways?
 
 Go to the Admin Panel -> Payment Methods and choose(or create) one of the Braintree gateways. On the Edit Page input API keys provided on the braintreepayments.com panel. From the Environment dropdown select 'Sandbox' option. Now on the checkout you can use VISA and MasterCard [test CC numbers](https://www.paypalobjects.com/en_US/vhelp/paypalmanager_help/credit_card_numbers.htm).
+
+### Does it work on mobile?
+
+### How do I contant Braintree?
