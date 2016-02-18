@@ -12,4 +12,4 @@ Go to the Admin Panel -> Payment Methods and choose(or create) one of the Braint
 
 ### Does it work on mobile?
 
-### How do I contant Braintree?
+### How do I contact Braintree?
